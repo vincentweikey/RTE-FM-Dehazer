@@ -44,10 +44,10 @@ cross-domain generalization.
 https://huggingface.co/datasets/Weichenfeng/P-HAZE
 
 - **Baidu Disc**:
-链接: https://pan.baidu.com/s/1dBdkB9Y52bSwdEo1Rk92oQ  密码: f7kq
+link: https://pan.baidu.com/s/1dBdkB9Y52bSwdEo1Rk92oQ  password: f7kq
 
 ## 🤗 Pretrained Checkpoints
 - **Baidu Disc**:
-链接: https://pan.baidu.com/s/1YA_K84M9AqQ2oLMyM0FQ7g  密码: 61lo
+link: https://pan.baidu.com/s/1YA_K84M9AqQ2oLMyM0FQ7g  password: 61lo
 
 
